@@ -1,0 +1,6 @@
+{
+  "name": "SafeShift Info Kiosks",
+  "description": "Multilingual, low-literacy info kiosks and mobile portal for factory safety notices, audio announcements, shift & leave tracking, and voice-based grievances.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
